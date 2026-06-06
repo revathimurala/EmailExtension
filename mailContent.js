@@ -55,7 +55,7 @@ function injectButton(){
                     'Content-type':'application/json',
                 },
                 body:JSON.stringify({
-                    "emailContent": "hey hi how are you",
+                    "emailContent": emailContent,
                     "tone": "professional"
                 })
             });
